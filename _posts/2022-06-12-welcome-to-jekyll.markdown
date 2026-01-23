@@ -1,29 +1,14 @@
 ---
 layout: post
-title:  "Welcome to Jekyll!"
-date:   2022-06-12 16:26:53 +0900
-categories: jekyll update
+title:  "개발 블로그를 시작하며"
+date:   2024-01-15 09:00:00 +0900
+categories: dev
 ---
-You’ll find this post in your `_posts` directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run `jekyll serve`, which launches a web server and auto-regenerates your site when a file is updated.
 
-Jekyll requires blog post files to be named according to the following format:
+개발 기록을 체계적으로 남기기 위해 이 공간을 열었습니다. 앞으로는 아래 내용을 중심으로 차근차근 정리할 예정입니다.
 
-`YEAR-MONTH-DAY-title.MARKUP`
+- 새로운 기술을 적용한 이유와 결과
+- 문제를 해결했던 과정과 배운 점
+- 작은 실험과 회고
 
-Where `YEAR` is a four-digit number, `MONTH` and `DAY` are both two-digit numbers, and `MARKUP` is the file extension representing the format used in the file. After that, include the necessary front matter. Take a look at the source for this post to get an idea about how it works.
-
-Jekyll also offers powerful support for code snippets:
-
-{% highlight ruby %}
-def print_hi(name)
-  puts "Hi, #{name}"
-end
-print_hi('Tom')
-#=> prints 'Hi, Tom' to STDOUT.
-{% endhighlight %}
-
-Check out the [Jekyll docs][jekyll-docs] for more info on how to get the most out of Jekyll. File all bugs/feature requests at [Jekyll’s GitHub repo][jekyll-gh]. If you have questions, you can ask them on [Jekyll Talk][jekyll-talk].
-
-[jekyll-docs]: https://jekyllrb.com/docs/home
-[jekyll-gh]:   https://github.com/jekyll/jekyll
-[jekyll-talk]: https://talk.jekyllrb.com/
+짧은 글이라도 꾸준히 기록해 흐름과 맥락을 남겨보겠습니다.
