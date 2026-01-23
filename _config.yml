@@ -18,16 +18,27 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Your awesome title
-email: your-email@example.com
-description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+title: Roy의 개발·일상 블로그
+email: hello@roykwak.dev
+description: >-
+  개발 기록과 일상의 순간을 함께 담는 공간. 깔끔한 메모, 작은 회고, 그리고
+  꾸준한 실험을 쌓아갑니다.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: jekyllrb
-github_username:  jekyll
+lang: ko
+timezone: Asia/Seoul
+
+author:
+  name: Roy
+  email: hello@roykwak.dev
+
+header_pages:
+  - index.markdown
+  - dev.markdown
+  - daily.markdown
+  - about.markdown
+
+permalink: /:categories/:title/
 
 # Build settings
 theme: minima

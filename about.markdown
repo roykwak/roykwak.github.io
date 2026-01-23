@@ -4,15 +4,15 @@ title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+안녕하세요! 이곳은 **개발 블로그 + 일상 블로그**로 운영되는 개인 기록 공간입니다.
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+### 무엇을 기록하나요?
+- **개발 기록**: 설계 과정, 구현 팁, 삽질 로그, 회고
+- **일상 기록**: 루틴, 취미, 책/음악/전시 메모, 작은 성장 로그
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
+### 운영 원칙
+- 짧더라도 정리된 글을 꾸준히 남깁니다.
+- 오늘의 기록이 내일의 힌트가 되도록 합니다.
+- 읽기 쉬운 구조와 깔끔한 톤을 유지합니다.
 
-
-[jekyll-organization]: https://github.com/jekyll
+필요한 내용이 있다면 언제든지 메일로 알려주세요.

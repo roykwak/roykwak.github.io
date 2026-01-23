@@ -1,0 +1,91 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@import "minima";
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: "Inter", "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  background: #f7f8fa;
+  color: #111827;
+}
+
+.site-header {
+  border-top: none;
+  border-bottom: 1px solid #e5e7eb;
+  background: #ffffff;
+}
+
+.site-title {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.wrapper {
+  max-width: 980px;
+}
+
+.page-content {
+  padding: 2.5rem 0;
+}
+
+.home-intro {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.06);
+}
+
+.home-intro h1 {
+  margin-top: 0;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+}
+
+.home-intro p {
+  margin-bottom: 0.5rem;
+  color: #4b5563;
+}
+
+.section-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.section-link {
+  display: block;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.section-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(15, 23, 42, 0.08);
+  text-decoration: none;
+}
+
+.post-list li {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 1.2rem 1.4rem;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.04);
+}
+
+.post-meta {
+  color: #6b7280;
+}
+
+.footer-col-wrapper {
+  color: #6b7280;
+}
